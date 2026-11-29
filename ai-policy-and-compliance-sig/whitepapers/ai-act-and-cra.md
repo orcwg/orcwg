@@ -313,7 +313,7 @@ These are examples, not requirements. Neither act names a tool for the points be
 
 - **Describing models in an SBOM:** [CycloneDX ML-BOM][mlbom] and the [SPDX 3 AI profile][spdxai].
 - **Finding models used in code:** [AIBoMGen][aibomgen] finds Hugging Face models and datasets used in code and writes a CycloneDX AI bill of materials.
-- **Testing a log store, and checking an open-weight release:** two [guides][guides] with test cases, installed as a pinned package (`pip install agent-evidence-vectors==0.38.0`) or run in CI as a GitHub Action (`uses: probityai/agent-evidence-vectors@v0.38.0`). The first checks whether a log store shows deleted, reordered or replayed records, which a check of signatures alone misses. A pass shows that the history was not changed after a reference to it was kept elsewhere. It does not show that the log was complete. The second checks whether a model release record carries what [Art 53(2)][ai53] makes a condition of its exemption: an open licence and public weights, architecture information and usage information. It reads the release record and fetches nothing.
+- **Testing a log store, and checking an open-weight release:** two [guides][guides] with test cases, installed as a pinned package (`pip install agent-evidence-vectors==0.39.0`) or run in CI as a GitHub Action (`uses: probityai/agent-evidence-vectors@v0.39.0`). The first checks whether a log store shows deleted, reordered or replayed records, which a check of signatures alone misses. A pass shows that the history was not changed after a reference to it was kept elsewhere. It does not show that the log was complete. The second checks whether a model release record carries what [Art 53(2)][ai53] makes a condition of its exemption: an open licence and public weights, architecture information and usage information. It reads the release record and fetches nothing.
 - **Checking a statement against records:** [agent-evidence-verify][pverify] (`pip install agent-evidence-verify==0.10.0`) checks whether a claim, such as a sentence in a report, is supported by the records it cites, and keeps the decision so that someone else can replay it.
 
 ## References
@@ -339,7 +339,6 @@ The following individuals have contributed to this document, either directly or 
 - Javier Valiño (Eclipse Foundation)
 - Lukas Kahwe Smith
 - Wiebe Vandendriessche (IDLab, Ghent University - imec)
-- Tobie Langel (UnlockOpen)
 
 If you have contributed to this document and are not properly acknowledged, or if you want to edit or remove your name, please let us know by [opening an issue](https://github.com/orcwg/orcwg/issues/new) and we will address it promptly.
 
