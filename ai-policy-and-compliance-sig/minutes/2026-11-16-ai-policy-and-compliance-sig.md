@@ -60,6 +60,6 @@ The upcoming pre-FOSDEM edition of the Code and Compliance event will focus heav
 
 ##Actions
 
-[Eclipse Foundation] Formally propose the FAQ, Inventory, and CRA/AI Act Overlap deliverables to the ORC Steering Committee for approval.
-[Eclipse Foundation] Publish the initial list of FAQ labels and draft questions on GitHub to kickstart community discussion.
-[Sankalp/Juan] Manually restructure the skeleton of the CRA/AI Act overlap document to ensure structural accuracy before continuing detailed drafting.
+* [Eclipse Foundation] Formally propose the FAQ, Inventory, and CRA/AI Act Overlap deliverables to the ORC Steering Committee for approval.
+* [Eclipse Foundation] Publish the initial list of FAQ labels and draft questions on GitHub to kickstart community discussion.
+* [Sankalp/Juan] Manually restructure the skeleton of the CRA/AI Act overlap document to ensure structural accuracy before continuing detailed drafting.
